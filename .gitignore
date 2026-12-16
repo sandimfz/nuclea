@@ -1,0 +1,8 @@
+/llama.cpp/
+/models/
+*.log
+/nuclea
+VISI.md
+KONSEP.md
+dataset/
+__pycache__/
